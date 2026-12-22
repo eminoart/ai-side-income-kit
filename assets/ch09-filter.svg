@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 548" role="img" aria-labelledby="t d">
+<title id="t">세 말이 모두 없을 때만 넘깁니다</title>
+<desc id="d">필터 창에 AI의 답이 기업만, 조건 안 맞음, 공고 아님을 포함하지 않는다는 조건 세 개를 AND로 이었다.</desc>
+<style>
+ text{font-family:Pretendard,-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif}
+ .paper{fill:#fff}.panel{fill:#f3f6f7}.tint{fill:#dcebf0}.fa{fill:#12455a}.fb{fill:#f28b50}.fm{fill:#a9b4b9}
+ .ink{fill:#1b2428}.soft{fill:#59666c}.accent{fill:#12455a}.onacc{fill:#fff}
+ .line{fill:none;stroke:#a9b4b9;stroke-width:1.5}.la{fill:none;stroke:#12455a;stroke-width:2}.lb{fill:none;stroke:#f28b50;stroke-width:2}
+ @media (prefers-color-scheme:dark){.paper{fill:#151b1e}.panel{fill:#1e272b}.tint{fill:#1f3b46}.fa{fill:#6fb6cf}.fm{fill:#66747a}
+ .ink{fill:#eef2f3}.soft{fill:#a9b4b9}.accent{fill:#8cc9de}.onacc{fill:#0d1a1f}.line{stroke:#66747a}.la{stroke:#6fb6cf}}
+</style>
+<rect class="paper" width="720" height="548"/>
+<text class="ink" x="32" y="56" font-size="28" font-weight="700">세 말이 모두 없을 때만 넘깁니다</text>
+<rect class="la" x="92" y="84" width="536" height="406" rx="12"/>
+<text class="soft" x="116" y="118" font-size="19">Label (이름)</text>
+<rect class="line" x="116" y="128" width="488" height="36" rx="6"/>
+<text class="ink" x="130" y="153" font-size="19">살펴볼 공고만</text>
+<text class="soft" x="116" y="192" font-size="19">Condition (조건)</text>
+<rect class="panel" x="116" y="204" width="488" height="66" rx="6"/>
+<rect class="fa" x="130" y="210" width="84" height="29" rx="5"/><text class="onacc" x="139" y="231" font-size="19" font-weight="700">AI의 답</text>
+<text class="soft" x="226" y="231" font-size="19">Text operators: Does not contain</text>
+<text class="ink" x="130" y="260" font-size="21" font-weight="700">기업만</text>
+<rect class="panel" x="116" y="280" width="488" height="66" rx="6"/>
+<rect class="fa" x="130" y="286" width="84" height="29" rx="5"/><text class="onacc" x="139" y="307" font-size="19" font-weight="700">AI의 답</text>
+<text class="soft" x="226" y="307" font-size="19">Text operators: Does not contain</text>
+<text class="ink" x="130" y="336" font-size="21" font-weight="700">조건 안 맞음</text>
+<rect class="tint" x="546" y="264" width="58" height="28" rx="6"/><text class="accent" x="556" y="285" font-size="19" font-weight="700">AND</text>
+<rect class="panel" x="116" y="356" width="488" height="66" rx="6"/>
+<rect class="fa" x="130" y="362" width="84" height="29" rx="5"/><text class="onacc" x="139" y="383" font-size="19" font-weight="700">AI의 답</text>
+<text class="soft" x="226" y="383" font-size="19">Text operators: Does not contain</text>
+<text class="ink" x="130" y="412" font-size="21" font-weight="700">공고 아님</text>
+<rect class="tint" x="546" y="340" width="58" height="28" rx="6"/><text class="accent" x="556" y="361" font-size="19" font-weight="700">AND</text>
+<rect class="fa" x="116" y="438" width="148" height="36" rx="6"/>
+<text class="onacc" x="130" y="463" font-size="19" font-weight="700">Add AND rule</text>
+<rect class="line" x="278" y="438" width="140" height="36" rx="6"/>
+<text class="soft" x="292" y="463" font-size="19">Add OR rule</text>
+<text class="soft" x="434" y="463" font-size="19">누르지 않음</text>
+<text class="soft" x="32" y="524" font-size="19">예시 화면. 'AI의 답' 조각의 이름은 화면마다 다름</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 536" role="img" aria-labelledby="t d">
+<title id="t">&#x27;보낼 것&#x27;만 찾아 메일 초안을 만듭니다</title>
+<desc id="d">예약 시트에서 알림 열이 보낼 것인 줄을 찾아 가게 지메일 초안을 만들고 직원이 읽고 보낸다.</desc>
+<style>
+ text{font-family:Pretendard,-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif}
+ .paper{fill:#fff}.panel{fill:#f3f6f7}.tint{fill:#dcebf0}.fa{fill:#12455a}.fb{fill:#f28b50}.fm{fill:#a9b4b9}
+ .ink{fill:#1b2428}.soft{fill:#59666c}.accent{fill:#12455a}.onacc{fill:#fff}
+ .line{fill:none;stroke:#a9b4b9;stroke-width:1.5}.la{fill:none;stroke:#12455a;stroke-width:2}.lb{fill:none;stroke:#f28b50;stroke-width:2}
+ @media (prefers-color-scheme:dark){.paper{fill:#151b1e}.panel{fill:#1e272b}.tint{fill:#1f3b46}.fa{fill:#6fb6cf}.fm{fill:#66747a}
+ .ink{fill:#eef2f3}.soft{fill:#a9b4b9}.accent{fill:#8cc9de}.onacc{fill:#0d1a1f}.line{stroke:#66747a}.la{stroke:#6fb6cf}}
+</style>
+<rect class="paper" width="720" height="536"/>
+<text class="ink" x="32" y="56" font-size="28" font-weight="700">'보낼 것'만 찾아 메일 초안을 만듭니다</text>
+<rect class="panel" x="32" y="84" width="656" height="204" rx="12"/>
+<text class="soft" x="52" y="116" font-size="19">가게의 '예약' 시트</text>
+<text class="soft" x="52" y="150" font-size="19" font-weight="700">예약일</text>
+<text class="soft" x="200" y="150" font-size="19" font-weight="700">시간</text>
+<text class="soft" x="330" y="150" font-size="19" font-weight="700">상태</text>
+<text class="soft" x="470" y="150" font-size="19" font-weight="700">알림</text>
+<rect class="fa" x="44" y="162" width="632" height="38" rx="6"/>
+<text class="onacc" x="52" y="188" font-size="19">내일</text>
+<text class="onacc" x="200" y="188" font-size="19">15:00</text>
+<text class="onacc" x="330" y="188" font-size="19">예약</text>
+<text class="onacc" x="470" y="188" font-size="19" font-weight="700">보낼 것</text>
+<text class="ink" x="52" y="230" font-size="19">내일</text>
+<text class="ink" x="200" y="230" font-size="19">16:00</text>
+<text class="ink" x="330" y="230" font-size="19">취소</text>
+<text class="ink" x="52" y="264" font-size="19">모레</text>
+<text class="ink" x="200" y="264" font-size="19">11:00</text>
+<text class="ink" x="330" y="264" font-size="19">예약</text>
+<path class="la" d="M196 296L196 330"/>
+<path class="la" d="M191.4 322.3L196 330L200.6 322.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="soft" x="214" y="320" font-size="19">매일 오후 5시, 메이크가 찾기</text>
+<rect class="la" x="32" y="340" width="372" height="126" rx="12"/>
+<text class="accent" x="52" y="372" font-size="19" font-weight="700">가게 지메일 초안</text>
+<text class="ink" x="52" y="408" font-size="21">[부르는 이름] 님, 내일 15:00에</text>
+<text class="ink" x="52" y="440" font-size="21">[내용] 예약이 있습니다.</text>
+<path class="la" d="M416 403L462 403"/>
+<path class="la" d="M454.3 407.6L462 403L454.3 398.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect class="tint" x="474" y="340" width="214" height="126" rx="12"/>
+<text class="ink" x="498" y="396" font-size="21" font-weight="700">직원이 읽고</text>
+<text class="ink" x="498" y="428" font-size="21" font-weight="700">보내기</text>
+<text class="soft" x="32" y="508" font-size="19">예시 화면. 시간과 예약은 연습용 값</text>
+</svg>

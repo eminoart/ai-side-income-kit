@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>자동화 1. 메모를 문서와 메일 초안으로</title><meta name="description" content="메이크를 처음 써 보는 실습입니다. 나머지 자동화가 모두 이 순서를 씁니다."><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"></head>
+<body data-p="01"><nav class="top"><div><a href="../index.html">부업 실습</a><a href="../index.html#list">실습 목록</a><a href="../prompts.html">지시문 모음</a></div></nav>
+<main><div class="doc"><h1>자동화 1. 메모를 문서와 메일 초안으로</h1><p class="lead">메이크를 처음 써 보는 실습입니다. 나머지 자동화가 모두 이 순서를 씁니다.</p><div class="meta"><span>책 3장</span><span>시트 → AI → 문서 → 지메일</span></div><div class="prog"><span></span><progress max="39" value="0" aria-label="끝낸 단계"></progress><button type="button">표시 지우기</button></div><p class="call">메이크 화면은 영어입니다. 메뉴 이름은 2026년 12월 공식 도움말을 보고 적었습니다. 화면이 바뀌어 이름이 다르면 뜻이 같은 것을 고르세요.</p><div class="toc"><a href="#s1">시트 준비하기</a><a href="#s2">메이크에 가입하기</a><a href="#s3">메이크에서 시트 연결하기</a><a href="#s4">AI 붙이기</a><a href="#s5">문서와 지메일 초안 붙이기</a><a href="#s6">시험하고 켜기</a><a href="#s7">지메일 연결이 막힐 때</a></div><p>대화창에서는 매번 지시문을 붙여 넣고 답을 옮겨야 했습니다. 자동화 1은 그 왕복을 없앱니다. 시트에 메모 한 줄을 쓰면 구글 문서 하나와 지메일 초안 하나가 생깁니다.</p>
+<p>시트에 쓰는 줄은 이렇습니다.</p>
+<div class="box"><div class="bh"><span>시트에 넣을 한 줄</span><span class="hint">첫 칸에 붙이면 칸마다 나뉩니다.</span><button class="cp" type="button" data-t="2027-01-09	겨울 물 주기	몬스테라 잎이 노랗게 됨. 물을 주 2회 줌. 화분 밑에 물이 고임. 사진 있음	확인 전">복사</button></div><div class="tw"><table><tr><td>2027-01-09</td><td>겨울 물 주기</td><td>몬스테라 잎이 노랗게 됨. 물을 주 2회 줌. 화분 밑에 물이 고임. 사진 있음</td><td>확인 전</td></tr></table></div></div>
+<p>문서에는 이런 글이 담깁니다. 실제로 받은 답이 아니라 예시 답입니다.</p>
+<div class="box ex"><div class="bh"><span>예시</span></div><pre>한 줄 요약: 물을 주 2회 준 몬스테라의 잎이 노랗게 변했다.
+정리: 화분 밑에 물이 고여 있었다. 사진이 있다.
+확인할 것: 잎이 변한 시기, 화분 크기, 원인(메모에 없음)
+다음 할 일: 화분 밑을 비우고 다음 물 준 날을 기록한다.</pre></div>
+<p><b>목표</b>: 구글 시트 → AI → 구글 문서 → 지메일 초안을 하나로 잇습니다.</p>
+<p><b>준비물</b>: PC, 구글 계정. 메이크 무료 계정은 4단계에서 만듭니다. 비용은 0원이고, 이틀로 나눠 한 시간쯤 잡습니다. 첫날은 22단계까지, 둘째 날은 23단계부터 합니다. 첫날에 AI의 답이 나오는 것까지 보고, 둘째 날에 그 답을 문서와 메일로 옮깁니다. 하루에 이어서 해도 됩니다. 긴 지시문은 '복사' 단추로 옮깁니다. 개인 메일을 연결하기 꺼려지면 부업용 구글 계정을 먼저 만들어 씁니다. 본업과 가족 메일이 섞이지 않습니다. 메이크 화면은 영어이므로 메뉴 이름을 그대로 적고 뜻을 붙였습니다. 순서는 2026년 12월에 확인한 공식 도움말을 따랐습니다. 화면이 바뀌면 이름과 위치가 다를 수 있습니다.</p>
+<figure><img src="../assets/ch03-automation1-flow.svg" alt="자동화 1은 메일 초안에서 멈추고 보내기는 사람이 합니다" loading="lazy"><figcaption>자동화 1은 메일 초안에서 멈추고 보내기는 사람이 합니다. Make 도움말의 연결 순서에 맞춘 저자 구성</figcaption></figure>
+<h2 id="s1">시트 준비하기</h2>
+<ol class="st">
+<li><label><input type="checkbox" id="c1"><span class="no">1</span><span class="tx">새 구글 시트를 만들고 이름을 '메모함'으로 바꾸세요.</span></label></li>
+<li><label><input type="checkbox" id="c2"><span class="no">2</span><span class="tx">A1부터 D1까지 날짜, 주제, 메모, 상태를 적으세요.</span></label></li>
+<li><label><input type="checkbox" id="c3"><span class="no">3</span><span class="tx">2행에 연습용 메모 한 줄을 적으세요. 상태 칸은 '확인 전'으로 두세요.</span></label></li>
+</ol>
+<p>중간에 빈 줄을 두지 않습니다. 메이크는 빈 줄 뒤의 행을 읽지 않습니다.</p>
+<h2 id="s2">메이크에 가입하기</h2>
+<ol class="st">
+<li><label><input type="checkbox" id="c4"><span class="no">4</span><span class="tx">PC에서 <code>make.com</code>을 열고 계정을 만드세요. 이미 있으면 로그인하세요. </span></label></li>
+<li><label><input type="checkbox" id="c5"><span class="no">5</span><span class="tx">요금제를 고르는 화면이 나오면 무료인 'Free'를 고르세요. </span></label></li>
+</ol>
+<h2 id="s3">메이크에서 시트 연결하기</h2>
+<ol class="st">
+<li><label><input type="checkbox" id="c6"><span class="no">6</span><span class="tx">오른쪽 위 '+ Create a new scenario'(새 자동화 만들기)를 누르세요.</span></label></li>
+<li><label><input type="checkbox" id="c7"><span class="no">7</span><span class="tx">왼쪽 위 'New scenario'를 눌러 이름을 '자동화 1'로 바꾸세요.</span></label></li>
+<li><label><input type="checkbox" id="c8"><span class="no">8</span><span class="tx">가운데 큰 '+'를 누르고 'Google Sheets'를 찾으세요.</span></label></li>
+<li><label><input type="checkbox" id="c9"><span class="no">9</span><span class="tx">'Watch New Rows'(새 행 지켜보기)를 고르세요.</span></label></li>
+<li><label><input type="checkbox" id="c10"><span class="no">10</span><span class="tx">'Create a connection'(연결 만들기)을 누르고 'Sign in with Google'로 로그인하세요.</span></label></li>
+<li><label><input type="checkbox" id="c11"><span class="no">11</span><span class="tx">요청하는 권한을 읽고 'Continue'(계속)를 누르세요.</span></label></li>
+<li><label><input type="checkbox" id="c12"><span class="no">12</span><span class="tx">'Spreadsheet ID'에서 '메모함'을 고르세요.</span></label></li>
+<li><label><input type="checkbox" id="c13"><span class="no">13</span><span class="tx">'Sheet Name'에서 <code>시트1</code>을 고르세요.</span></label></li>
+<li><label><input type="checkbox" id="c14"><span class="no">14</span><span class="tx">'Table contains headers'(머리글 있음)를 'Yes'로 두세요.</span></label></li>
+<li><label><input type="checkbox" id="c15"><span class="no">15</span><span class="tx">'Row with headers'(머리글 범위)에 <code>A1:Z1</code>을 넣으세요.</span></label></li>
+<li><label><input type="checkbox" id="c16"><span class="no">16</span><span class="tx">'Limit'(한 번에 읽을 행)을 2로 두고 'Save'(저장)를 누르세요.</span></label></li>
+<li><label><input type="checkbox" id="c17"><span class="no">17</span><span class="tx">'Choose where to start'(시작할 곳)에서 'All'(전부)을 고르세요.</span></label></li>
+</ol>
+<p>메이크에 이어 붙이는 작업 하나하나를 모듈이라고 합니다. 방금 넣은 시트 모듈을 오른쪽 클릭하고 'Run this module'(이 모듈 실행)을 누릅니다. 위에 뜬 숫자 풍선을 눌러 메모가 보이면 연결된 것입니다.</p>
+<h2 id="s4">AI 붙이기</h2>
+<ol class="st">
+<li><label><input type="checkbox" id="c18"><span class="no">18</span><span class="tx">시트 모듈 오른쪽의 '+'를 누르고 'Make AI Toolkit'을 찾으세요.</span></label></li>
+<li><label><input type="checkbox" id="c19"><span class="no">19</span><span class="tx">'Simple Text Prompt'(간단한 글 지시)를 고르세요.</span></label></li>
+<li><label><input type="checkbox" id="c20"><span class="no">20</span><span class="tx">'Create a connection'(연결 만들기)을 누르고, 'Model'(모델)은 이름에 'Small'이 있는 것을 골라 저장하세요.</span></label></li>
+<li><label><input type="checkbox" id="c21"><span class="no">21</span><span class="tx">'Text'(글) 칸에 아래 글을 넣으세요.</span></label></li>
+<li><label><input type="checkbox" id="c22"><span class="no">22</span><span class="tx"><code>[시트의 &#x27;주제&#x27;]</code>와 <code>[시트의 &#x27;메모&#x27;]</code>를 대괄호까지 지우고, 그 자리에 시트의 항목을 끼운 뒤 저장하세요.</span></label></li>
+</ol>
+<p>20단계의 연결은 앞의 구글 로그인과 다릅니다. 메이크에 들어 있는 AI를 쓰므로 다른 곳에 가입하거나 API 키(다른 프로그램에서 AI를 부를 때 쓰는 비밀번호 같은 값)를 받을 필요가 없습니다. 연결 이름을 묻는 칸은 그대로 두어도 됩니다. 유료 요금제라 연결 종류부터 묻는다면 'Make's AI Provider'(메이크가 제공하는 AI)를 고릅니다. 이 AI는 무료 요금제에서도 쓸 수 있고, 챗GPT 구독과는 별개입니다.</p>
+<div class="box pr"><div class="bh"><span>지시문</span><button class="cp" type="button" data-t="아래 메모를 정리해 주세요.
+주제: [시트의 &#x27;주제&#x27;]
+메모: [시트의 &#x27;메모&#x27;]
+
+한 줄 요약, 정리, 확인할 것, 다음 할 일 순서로 써 주세요.
+메모에 없는 사실, 숫자, 원인을 더하지 마세요.
+모르는 것은 &#x27;확인할 것&#x27;에 적어 주세요.
+500자를 넘기지 말고 꾸밈 기호 없이 글로만 답해 주세요.">복사</button></div><pre>아래 메모를 정리해 주세요.
+주제: <mark>[시트의 &#x27;주제&#x27;]</mark>
+메모: <mark>[시트의 &#x27;메모&#x27;]</mark>
+
+한 줄 요약, 정리, 확인할 것, 다음 할 일 순서로 써 주세요.
+메모에 없는 사실, 숫자, 원인을 더하지 마세요.
+모르는 것은 &#x27;확인할 것&#x27;에 적어 주세요.
+500자를 넘기지 말고 꾸밈 기호 없이 글로만 답해 주세요.</pre></div>
+<p><b>항목을 끼우는 법.</b> 'Text' 칸 안을 누르면 옆에 목록이 뜹니다. 'Google Sheets' 아래에 <code>날짜 (A)</code>, <code>주제 (B)</code>처럼 시트의 머리글이 나옵니다. 글에서 '주제: ' 바로 뒤에 커서를 두고 목록의 <code>주제 (B)</code>를 누르면, 색이 칠해진 조각이 들어갑니다. 메모도 같은 방법으로 넣습니다. 대괄호와 글자가 그대로 남아 있으면 끼운 것이 아닙니다. 그 글자를 지우고 목록에서 다시 누릅니다. 뒤의 장에서 '끼운다'고 하면 모두 이 방법입니다.</p>
+<figure><img src="../assets/ch03-insert-item.svg" alt="목록에서 누른 항목은 색이 칠해진 조각으로 들어갑니다" loading="lazy"><figcaption>목록에서 누른 항목은 색이 칠해진 조각으로 들어갑니다. 예시 화면. Make 도움말, 2026-12-22 확인</figcaption></figure>
+<p>여기까지 한 번 돌려 봅니다. 시트 모듈을 오른쪽 클릭해 'Choose where to start'에서 'All'을 고르고, 'Run once'(한 번 실행)를 누릅니다. AI 모듈 위의 숫자 풍선을 누르면 AI가 쓴 글과 그 글이 든 항목의 이름을 볼 수 있습니다. 이 이름을 종이에 적어 둡니다. 25단계에서 씁니다. 정리한 글이 보이면 'Save'(저장)를 누릅니다. 오늘은 여기까지입니다.</p>
+<p><b>둘째 날 다시 여는 법.</b> <code>make.com</code>에 로그인하고 왼쪽 메뉴에서 'Scenarios'(자동화 목록)를 누릅니다. 목록에서 '자동화 1'을 고릅니다. 바로 편집 화면이 나오지 않으면 자동화 그림이나 오른쪽 위 'Edit'(편집)를 누릅니다. 어제 만든 모듈 두 개가 보이면 23단계부터 이어 갑니다.</p>
+<h2 id="s5">문서와 지메일 초안 붙이기</h2>
+<ol class="st">
+<li><label><input type="checkbox" id="c23"><span class="no">23</span><span class="tx">AI 모듈 오른쪽 '+'를 누르고 'Google Docs'의 'Create a Document'(문서 만들기)를 고르세요.</span></label></li>
+<li><label><input type="checkbox" id="c24"><span class="no">24</span><span class="tx">'Name'(이름)에 시트의 '주제'를 끼우세요.</span></label></li>
+<li><label><input type="checkbox" id="c25"><span class="no">25</span><span class="tx">'Content'(내용) 칸을 누르고, 뜨는 목록의 'Make AI Toolkit' 아래에서 AI가 쓴 글이 든 항목을 고르세요. 앞으로 'AI의 답을 끼운다'고 하면 이 항목을 고르라는 뜻입니다. </span></label></li>
+<li><label><input type="checkbox" id="c26"><span class="no">26</span><span class="tx">'New Document's Location'(저장 위치)에서 폴더를 고르고 저장하세요.</span></label></li>
+</ol>
+<p>여기까지가 문서 만들기입니다. 메일 연결이 부담스러우면 27~29단계를 건너뛰고 30단계로 가도 됩니다. 그때는 32단계에서 문서만 확인합니다.</p>
+<ol class="st">
+<li><label><input type="checkbox" id="c27"><span class="no">27</span><span class="tx">문서 모듈 오른쪽 '+'를 누르고 'Gmail'의 'Create a draft email'(메일 초안 만들기)을 고르세요.</span></label></li>
+<li><label><input type="checkbox" id="c28"><span class="no">28</span><span class="tx">'To'(받는 사람)에 내 주소를 적으세요.</span></label></li>
+<li><label><input type="checkbox" id="c29"><span class="no">29</span><span class="tx">'Subject'(제목)에 시트의 '주제'를, 'Body contents'(본문)에 AI의 답을 끼우고 저장하세요.</span></label></li>
+</ol>
+<p>'Send an email'(메일 보내기)을 고르지 않도록 주의합니다. 초안 모듈은 저장만 하지만 보내기 모듈은 바로 보내고, 보낸 메일은 거둘 수 없습니다.</p>
+<h2 id="s6">시험하고 켜기</h2>
+<ol class="st">
+<li><label><input type="checkbox" id="c30"><span class="no">30</span><span class="tx">시트 모듈을 오른쪽 클릭하고 'Choose where to start'에서 'All'을 다시 고르세요.</span></label></li>
+<li><label><input type="checkbox" id="c31"><span class="no">31</span><span class="tx">'Save'를 누르고 'Run once'를 누르세요.</span></label></li>
+<li><label><input type="checkbox" id="c32"><span class="no">32</span><span class="tx">구글 문서와 지메일의 임시보관함을 여세요.</span></label></li>
+</ol>
+<p class="ok"><b>결과 확인.</b> 문서 하나와 초안 하나가 있고(메일을 건너뛰었다면 문서만), 메모에 없던 사실이 끼어들지 않았으면 성공입니다. 시트의 상태 칸은 '확인함'으로 직접 바꿉니다. 이 칸은 내가 보려고 적는 것이며, 자동화는 이 값을 보지 않습니다.</p>
+<p>계속 돌리려면 아래 순서로 켭니다.</p>
+<p>먼저 시간대를 봅니다. 오른쪽 위 프로필 그림에서 'Profile'(프로필)을 누르고 'Time zone options'(시간대)를 서울로 맞춥니다. 다르면 예약한 시각이 어긋납니다. 맞춘 뒤 앞의 방법으로 자동화 1을 다시 엽니다.</p>
+<ol class="st">
+<li><label><input type="checkbox" id="c33"><span class="no">33</span><span class="tx">'Every 15 minutes'(15분마다)로 표시된 실행 주기를 누르세요.</span></label></li>
+<li><label><input type="checkbox" id="c34"><span class="no">34</span><span class="tx">'Daily'(매일)로 바꾸고 저녁 시각을 고르세요.</span></label></li>
+<li><label><input type="checkbox" id="c35"><span class="no">35</span><span class="tx">시트 모듈의 'Choose where to start'를 'From now on'(지금부터)으로 바꾸세요. 그래야 시험한 줄을 다시 읽지 않고 새로 적은 줄부터 처리합니다.</span></label></li>
+<li><label><input type="checkbox" id="c36"><span class="no">36</span><span class="tx">'Run once' 옆의 'Save'를 누르세요. 창 안의 'Save'와 별개로, 자동화 전체를 저장하는 단추입니다.</span></label></li>
+<li><label><input type="checkbox" id="c37"><span class="no">37</span><span class="tx">오른쪽 위 스위치를 'Active'(켜짐)로 바꾸세요. 초록색이면 켜진 것입니다.</span></label></li>
+<li><label><input type="checkbox" id="c38"><span class="no">38</span><span class="tx">시트 맨 아래에 새 메모 한 줄을 적으세요.</span></label></li>
+<li><label><input type="checkbox" id="c39"><span class="no">39</span><span class="tx">정한 시각이 지난 뒤 문서와 초안이 하나씩 늘었는지 보세요.</span></label></li>
+</ol>
+<p>한 번 돌 때 두 줄까지만 읽습니다. 메모를 많이 적은 날에는 나머지가 다음 실행으로 넘어갑니다.</p>
+<p>문서나 메일의 글이 한 덩어리로 붙어 나오면 지시문 끝에 '줄을 바꿀 때마다 <code>&lt;br&gt;</code>을 넣어 주세요'를 더합니다. <code>&lt;br&gt;</code>은 줄을 바꾸라는 표시이고, 두 모듈의 본문 칸이 이런 표시를 읽습니다. 메모는 다른 곳에서 다 쓴 뒤 한 번에 붙여 넣는 편이 안전합니다. 쓰는 도중에 실행되면 반쪽짜리 줄을 읽을 수 있습니다.</p>
+<h2 id="s7">지메일 연결이 막힐 때</h2>
+<p>메이크의 지메일 안내에 따르면 개인 지메일도 'Sign in with Google'로 바로 연결합니다. 대신 6개월마다 다시 승인해야 합니다. 구글 클라우드에서 연결 설정을 따로 만드는 방법도 있지만, 처음 쓰는 사람에게는 권하지 않습니다. 연결이 막히면 이렇게 줄입니다.</p>
+<ul>
+<li><b>문서까지만 만듭니다.</b> 27~29단계를 빼도 쓸모가 있습니다. 매일 저녁 구글 문서 폴더를 엽니다.</li>
+<li><b>AI 연결이 막히면 모델 목록부터 봅니다.</b> 'Model' 칸이 비어 있으면 연결을 다시 만듭니다. API 키를 묻는 칸이 나오면 다른 회사의 AI를 고른 것이므로 'Make's AI Provider'로 바꿉니다.</li>
+<li><b>구글 연결이 모두 막히면 손으로 합니다.</b> 같은 지시문을 대화창에 넣고 답을 문서에 붙입니다.</li>
+</ul><div class="nx"><a href="00.html">← 준비</a><a href="02.html">자동화 2 →</a></div></div></main>
+<footer><div>『AI 시대, 돈이 쌓이는 부업』의 실습 페이지입니다. 책 속 숫자와 가게는 연습용으로 지어낸 것입니다. 체크한 단계는 지금 쓰는 브라우저에만 저장됩니다.</div></footer><script src="../assets/app.js"></script></body></html>

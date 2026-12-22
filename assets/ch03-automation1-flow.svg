@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 414" role="img" aria-labelledby="t d">
+<title id="t">메일 초안까지만 자동, 보내기는 사람이 합니다</title>
+<desc id="d">시트 새 줄, AI 정리, 구글 문서 저장, 지메일 초안까지 메이크가 하고 읽고 보내는 일은 사람이 한다.</desc>
+<style>
+ text{font-family:Pretendard,-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif}
+ .paper{fill:#fff}.panel{fill:#f3f6f7}.tint{fill:#dcebf0}.fa{fill:#12455a}.fb{fill:#f28b50}.fm{fill:#a9b4b9}
+ .ink{fill:#1b2428}.soft{fill:#59666c}.accent{fill:#12455a}.onacc{fill:#fff}
+ .line{fill:none;stroke:#a9b4b9;stroke-width:1.5}.la{fill:none;stroke:#12455a;stroke-width:2}.lb{fill:none;stroke:#f28b50;stroke-width:2}
+ @media (prefers-color-scheme:dark){.paper{fill:#151b1e}.panel{fill:#1e272b}.tint{fill:#1f3b46}.fa{fill:#6fb6cf}.fm{fill:#66747a}
+ .ink{fill:#eef2f3}.soft{fill:#a9b4b9}.accent{fill:#8cc9de}.onacc{fill:#0d1a1f}.line{stroke:#66747a}.la{stroke:#6fb6cf}}
+</style>
+<rect width="720" height="414" class="paper"/>
+<text x="32" y="58" class="ink" font-size="28" font-weight="700">메일 초안까지만 자동,</text>
+<text x="32" y="98" class="ink" font-size="28" font-weight="700">보내기는 사람이 합니다</text>
+<g transform="translate(0 128)"><path d="M42 10h68a6 6 0 0 1 6 6v56a6 6 0 0 1 -6 6h-68a6 6 0 0 1 -6 -6v-56a6 6 0 0 1 6 -6z" class="la"/><rect x="37" y="45" width="78" height="16" class="tint"/><path d="M36 28L116 28" class="line"/><path d="M36 45L116 45" class="line"/><path d="M36 61L116 61" class="line"/><path d="M62 10L62 78" class="line"/><path d="M88 10L88 78" class="line"/>
+<text x="76" y="118" class="ink" font-size="19" text-anchor="middle">시트에</text>
+<text x="76" y="146" class="ink" font-size="19" text-anchor="middle">새 줄</text>
+<rect x="180" y="12" width="76" height="64" class="fa" rx="14"/><path d="M218 24l5 15l15 5l-15 5l-5 15l-5 -15l-15 -5l15 -5z" class="lb" style="stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round"/>
+<text x="218" y="118" class="ink" font-size="19" text-anchor="middle">AI가</text>
+<text x="218" y="146" class="ink" font-size="19" text-anchor="middle">정리</text>
+<path d="M132 44H160M153 38L160 44L153 50" class="la" style="stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M330 4h42l18 18v62h-60zM372 4v18h18" class="la" style="stroke-linecap:round;stroke-linejoin:round"/><path d="M342 38L378 38" class="line" style="stroke-width:3"/><path d="M342 51L378 51" class="line" style="stroke-width:3"/><path d="M342 64L364 64" class="line" style="stroke-width:3"/>
+<text x="360" y="118" class="ink" font-size="19" text-anchor="middle">구글 문서에</text>
+<text x="360" y="146" class="ink" font-size="19" text-anchor="middle">저장</text>
+<path d="M274 44H302M295 38L302 44L295 50" class="la" style="stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M468 16h68a6 6 0 0 1 6 6v44a6 6 0 0 1 -6 6h-68a6 6 0 0 1 -6 -6v-44a6 6 0 0 1 6 -6z" class="la"/><path d="M464 20l38 28l38 -28" class="la" style="stroke-linecap:round;stroke-linejoin:round"/>
+<text x="502" y="118" class="ink" font-size="19" text-anchor="middle">지메일</text>
+<text x="502" y="146" class="ink" font-size="19" text-anchor="middle">초안</text>
+<path d="M416 44H444M437 38L444 44L437 50" class="la" style="stroke-linecap:round;stroke-linejoin:round"/>
+<circle cx="644" cy="26" r="16" class="fb"/><path d="M614 80c0 -40 60 -40 60 0z" class="lb" style="stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round"/>
+<text x="644" y="118" class="ink" font-size="19" text-anchor="middle">읽고 고쳐</text>
+<text x="644" y="146" class="ink" font-size="19" text-anchor="middle">직접 보냄</text>
+<path d="M558 44H586M579 38L586 44L579 50" class="lb" style="stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M32 176v10H546v-10" class="la"/>
+<text x="289" y="216" class="ink" font-size="21" text-anchor="middle" font-weight="700">메이크가 하는 일</text>
+<path d="M596 176v10H688v-10" class="lb"/>
+<text x="644" y="216" class="ink" font-size="21" text-anchor="middle" font-weight="700">사람</text></g>
+<text x="32" y="388" class="soft" font-size="19">Make 도움말의 연결 순서에 맞춘 저자 구성</text>
+</svg>

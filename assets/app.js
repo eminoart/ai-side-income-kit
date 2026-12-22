@@ -1,0 +1,9 @@
+const K="aisik:";const get=k=>{try{return JSON.parse(localStorage.getItem(K+k)||"[]")}catch(e){return[]}};
+document.addEventListener("click",async e=>{const b=e.target.closest(".cp");if(!b)return;const t=b.dataset.t,o=b.dataset.l||(b.dataset.l=b.textContent);let ok=true;
+try{await navigator.clipboard.writeText(t)}catch(_){const a=document.createElement("textarea");a.value=t;a.style.position="fixed";a.style.opacity=0;document.body.append(a);a.select();ok=document.execCommand("copy");a.remove()}
+b.textContent=ok?"복사됨":"직접 끌어 복사하세요";b.classList.toggle("ok",ok);clearTimeout(b._t);b._t=setTimeout(()=>{b.textContent=o;b.classList.remove("ok")},1600)});
+const pg=document.body.dataset.p;if(pg){const cs=[...document.querySelectorAll(".st input")],pr=document.querySelector(".prog progress"),tx=document.querySelector(".prog span");
+const draw=()=>{const n=cs.filter(c=>c.checked).length;pr.value=n;tx.textContent=n+" / "+cs.length+"단계"};const save=()=>{try{localStorage.setItem(K+pg,JSON.stringify(cs.filter(c=>c.checked).map(c=>c.id)))}catch(e){}draw()};
+const s=new Set(get(pg));cs.forEach(c=>{c.checked=s.has(c.id);c.addEventListener("change",save)});document.querySelector(".prog button").onclick=()=>{cs.forEach(c=>c.checked=false);save()};draw()}
+document.querySelectorAll("[data-c]").forEach(x=>{const n=get(x.dataset.c).length,t=+x.dataset.n;if(n){x.textContent=n>=t?"완료":n+" / "+t+"단계";x.classList.toggle("done",n>=t)}});
+const q=document.querySelector(".q");if(q)q.addEventListener("input",()=>{const v=q.value.trim().toLowerCase();let n=0;document.querySelectorAll(".pi").forEach(d=>{const h=!(d.textContent+d.closest('.pg').querySelector('h2').textContent).toLowerCase().includes(v);d.hidden=h;if(!h)n++});document.querySelectorAll(".pg").forEach(g=>g.hidden=![...g.querySelectorAll(".pi")].some(d=>!d.hidden));document.querySelector(".cnt").textContent=n?n+"개":"찾는 말이 든 지시문이 없습니다."});

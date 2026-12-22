@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 490" role="img">
+<title>원고와 일정까지만 자동입니다</title>
+<desc>사람이 시트에 원본 글과 형식 하나를 적으면 AI 원고, 구글 문서, 발행 일정까지 자동으로 만들어지고 촬영, 확인, 올리기는 사람이 한다.</desc>
+<style>
+ text{font-family:Pretendard,-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif}
+ .paper{fill:#fff}.panel{fill:#f3f6f7}.tint{fill:#dcebf0}.fa{fill:#12455a}.fb{fill:#f28b50}.fm{fill:#a9b4b9}
+ .ink{fill:#1b2428}.soft{fill:#59666c}.accent{fill:#12455a}.onacc{fill:#fff}
+ .line{fill:none;stroke:#a9b4b9;stroke-width:1.5}.la{fill:none;stroke:#12455a;stroke-width:2}.lb{fill:none;stroke:#f28b50;stroke-width:2}
+ @media (prefers-color-scheme:dark){.paper{fill:#151b1e}.panel{fill:#1e272b}.tint{fill:#1f3b46}.fa{fill:#6fb6cf}.fm{fill:#66747a}
+ .ink{fill:#eef2f3}.soft{fill:#a9b4b9}.accent{fill:#8cc9de}.onacc{fill:#0d1a1f}.line{stroke:#66747a}.la{stroke:#6fb6cf}}
+</style>
+<rect class="paper" width="720" height="490"/>
+<text x="32" y="58" class="ink" font-size="28" font-weight="700">원고와 일정까지만 자동입니다</text>
+<text x="32" y="92" class="soft" font-size="19">자동화 3. 글과 형식 하나를 넣은 뒤의 일</text>
+<rect x="32" y="118" width="656" height="170" class="tint" rx="12"/>
+<text x="52" y="154" class="accent" font-size="19" font-weight="700">자동(메이크)</text>
+<rect x="32" y="302" width="656" height="130" class="panel" rx="12"/>
+<text x="52" y="414" class="accent" font-size="19" font-weight="700">사람</text>
+<rect x="52" y="322" width="196" height="60" class="paper" rx="8"/>
+<text x="150" y="360" class="ink" font-size="21" text-anchor="middle" font-weight="700">글과 형식 적기</text>
+<rect x="222" y="173" width="112" height="60" class="fa" rx="8"/>
+<text x="278" y="211" class="onacc" font-size="21" text-anchor="middle" font-weight="700">AI 원고</text>
+<rect x="372" y="138" width="136" height="60" class="paper" rx="8"/>
+<text x="440" y="176" class="ink" font-size="21" text-anchor="middle" font-weight="700">구글 문서</text>
+<rect x="372" y="208" width="136" height="60" class="paper" rx="8"/>
+<text x="440" y="246" class="ink" font-size="21" text-anchor="middle" font-weight="700">발행 일정</text>
+<rect x="414" y="322" width="254" height="60" class="paper" rx="8"/>
+<text x="541" y="360" class="ink" font-size="21" text-anchor="middle" font-weight="700">촬영, 확인, 올리기</text>
+<path d="M130 322V203" class="la" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M130 203L214 203M206.3 198.3L214 203L206.3 207.7" class="la" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M342 195L364 174M355.2 175.9L364 174L361.7 182.7" class="la" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M342 211L364 232M361.7 223.3L364 232L355.2 230.1" class="la" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M516 168H590M516 238H590M590 168V238" class="la" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M590 238L590 314M594.7 306.3L590 314L585.3 306.3" class="la" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="466" class="soft" font-size="19">저자 정리</text>
+</svg>

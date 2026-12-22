@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 512" role="img" aria-labelledby="t d">
+<title id="t">목록에서 누르면 조각으로 들어갑니다</title>
+<desc id="d">목록에서 주제와 메모를 누르면 Text 칸에 색칠된 조각으로 들어간다. 대괄호 글자가 남으면 끼운 것이 아니다.</desc>
+<style>
+ text{font-family:Pretendard,-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif}
+ .paper{fill:#fff}.panel{fill:#f3f6f7}.tint{fill:#dcebf0}.fa{fill:#12455a}.fb{fill:#f28b50}.fm{fill:#a9b4b9}
+ .ink{fill:#1b2428}.soft{fill:#59666c}.accent{fill:#12455a}.onacc{fill:#fff}
+ .line{fill:none;stroke:#a9b4b9;stroke-width:1.5}.la{fill:none;stroke:#12455a;stroke-width:2}.lb{fill:none;stroke:#f28b50;stroke-width:2}
+ @media (prefers-color-scheme:dark){.paper{fill:#151b1e}.panel{fill:#1e272b}.tint{fill:#1f3b46}.fa{fill:#6fb6cf}.fm{fill:#66747a}
+ .ink{fill:#eef2f3}.soft{fill:#a9b4b9}.accent{fill:#8cc9de}.onacc{fill:#0d1a1f}.line{stroke:#66747a}.la{stroke:#6fb6cf}}
+</style>
+<rect class="paper" width="720" height="512"/>
+<text class="ink" x="32" y="56" font-size="28" font-weight="700">목록에서 누르면 조각으로 들어갑니다</text>
+<rect class="panel" x="32" y="84" width="296" height="290" rx="12"/>
+<text class="soft" x="52" y="118" font-size="19">누르면 뜨는 목록</text>
+<text class="ink" x="52" y="152" font-size="21" font-weight="700">Google Sheets</text>
+<rect class="fa" x="52" y="173" width="88" height="29" rx="5"/><text class="onacc" x="61" y="194" font-size="19" font-weight="700">날짜 (A)</text>
+<text class="soft" x="154" y="194" font-size="19">2027-01-09</text>
+<rect class="fa" x="52" y="219" width="88" height="29" rx="5"/><text class="onacc" x="61" y="240" font-size="19" font-weight="700">주제 (B)</text>
+<text class="soft" x="154" y="240" font-size="19">겨울 물 주기</text>
+<rect class="fa" x="52" y="265" width="88" height="29" rx="5"/><text class="onacc" x="61" y="286" font-size="19" font-weight="700">메모 (C)</text>
+<text class="soft" x="154" y="286" font-size="19">몬스테라 잎이…</text>
+<rect class="fa" x="52" y="311" width="90" height="29" rx="5"/><text class="onacc" x="61" y="332" font-size="19" font-weight="700">상태 (D)</text>
+<text class="soft" x="154" y="332" font-size="19">확인 전</text>
+<path class="lb" d="M296 233 C330 233 340 214 376 206"/>
+<path class="lb" d="M368 213L377 206L366 202" stroke-linecap="round" stroke-linejoin="round"/>
+<rect class="la" x="364" y="84" width="324" height="290" rx="12"/>
+<text class="soft" x="384" y="118" font-size="19">'Text' 칸</text>
+<text class="ink" x="384" y="158" font-size="21">아래 메모를 정리해 주세요.</text>
+<text class="ink" x="384" y="214" font-size="21">주제:</text>
+<rect class="fa" x="436" y="193" width="112" height="29" rx="5"/><text class="onacc" x="445" y="214" font-size="19" font-weight="700">1. 주제 (B)</text>
+<text class="ink" x="384" y="256" font-size="21">메모:</text>
+<rect class="fa" x="436" y="235" width="112" height="29" rx="5"/><text class="onacc" x="445" y="256" font-size="19" font-weight="700">1. 메모 (C)</text>
+<text class="ink" x="384" y="312" font-size="21">한 줄 요약, 정리, 확인할 것,</text>
+<text class="ink" x="384" y="344" font-size="21">다음 할 일 순서로 …</text>
+<rect class="panel" x="32" y="394" width="656" height="58" rx="12"/>
+<text class="ink" x="52" y="430" font-size="19" font-weight="700">아직 안 끼운 것:</text>
+<text class="ink" x="196" y="430" font-size="19">주제: [시트의 '주제']</text>
+<text class="soft" x="400" y="430" font-size="19">대괄호 글자가 그대로 남음</text>
+<text class="soft" x="32" y="488" font-size="19">예시 화면. 조각 앞의 숫자는 모듈 번호</text>
+</svg>

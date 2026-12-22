@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>자동화 7. 새 공고 모으고 고르기</title><meta name="description" content="새 공고를 모아 내 조건에 맞을 만한 것만 메일 초안으로 남깁니다."><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"></head>
+<body data-p="07"><nav class="top"><div><a href="../index.html">부업 실습</a><a href="../index.html#list">실습 목록</a><a href="../prompts.html">지시문 모음</a></div></nav>
+<main><div class="doc"><h1>자동화 7. 새 공고 모으고 고르기</h1><p class="lead">새 공고를 모아 내 조건에 맞을 만한 것만 메일 초안으로 남깁니다.</p><div class="meta"><span>책 9장</span><span>RSS → AI → 시트 → 필터 → 지메일</span></div><div class="prog"><span></span><progress max="22" value="0" aria-label="끝낸 단계"></progress><button type="button">표시 지우기</button></div><p class="call">메이크 화면은 영어입니다. 메뉴 이름은 2026년 12월 공식 도움말을 보고 적었습니다. 화면이 바뀌어 이름이 다르면 뜻이 같은 것을 고르세요. 메이크가 처음이면 <a href="01.html">자동화 1</a>부터 합니다. '3장처럼'이라고 나오는 곳도 자동화 1을 보면 됩니다.</p><div class="toc"><a href="#s1">공고가 들어오는 주소</a><a href="#s2">시트 만들기</a><a href="#s3">메이크에서 잇기</a><a href="#s4">결과 확인</a><a href="#s5">마감일 적기</a><a href="#s6">잘 안 될 때</a></div><p><b>목표</b>: 새 공고를 시트에 쌓고, AI가 제목으로 나눈 뒤, 살펴볼 것만 지메일 초안으로 남깁니다.</p>
+<p><b>준비물</b>: <a href="01.html">3장</a>에서 만든 메이크(Make) 계정, 구글 시트, 지메일. 비용은 0원입니다. 화면을 누르는 순서는 자동화 1과 같으므로 달라지는 곳만 적습니다.</p>
+<h2 id="s1">공고가 들어오는 주소</h2>
+<p>새 글 목록을 다른 프로그램이 읽게 내어 주는 주소를 RSS라고 합니다. 인증키 없이 열리는 두 곳을 씁니다.</p>
+<div class="box fn"><div class="bh"><span>주소</span></div><div class="fr"><b class="w">중소벤처기업부 사업공고</b><code>https://www.mss.go.kr/rss/smba/board/310.do</code><button class="cp" type="button" data-t="https://www.mss.go.kr/rss/smba/board/310.do">복사</button></div><div class="fr"><b class="w">구글 뉴스 검색(&#x27;공모전 모집&#x27;)</b><code>https://news.google.com/rss/search?q=공모전+모집&amp;hl=ko&amp;gl=KR&amp;ceid=KR:ko</code><button class="cp" type="button" data-t="https://news.google.com/rss/search?q=공모전+모집&amp;hl=ko&amp;gl=KR&amp;ceid=KR:ko">복사</button></div></div>
+<p>뒤의 것은 기사 링크이고 수상 소식도 섞입니다. 주소가 바뀔 수 있으므로 개인용 알림으로만 씁니다.</p>
+<p>지원사업을 찾으면 중소벤처기업부 주소를, 공모전을 찾으면 구글 뉴스 주소를 먼저 넣습니다. 뉴스에서는 주최 기관을 확인한 뒤 그 기관의 공고문을 찾습니다.</p>
+<p>공모전 사이트를 자동으로 긁어 오지는 않습니다. 링커리어 약관은 자동화 프로그램으로 접근하는 것을 금지합니다. 이런 곳은 직접 들어가 보고, K-Startup 뉴스레터와 기업마당 메일링을 함께 받습니다.</p>
+<h2 id="s2">시트 만들기</h2>
+<ol class="st">
+<li><label><input type="checkbox" id="c1"><span class="no">1</span><span class="tx">새 구글 시트 '공고 모음'을 만드세요.</span></label></li>
+<li><label><input type="checkbox" id="c2"><span class="no">2</span><span class="tx">첫 줄에 아래 머리글을 적으세요.</span></label></li>
+</ol>
+<div class="box"><div class="bh"><span>시트에 넣을 한 줄</span><span class="hint">첫 칸에 붙이면 칸마다 나뉩니다.</span><button class="cp" type="button" data-t="올라온 날	제목	링크	AI 분류	마감일	내 판정">복사</button></div><div class="tw"><table><tr><td>올라온 날</td><td>제목</td><td>링크</td><td>AI 분류</td><td>마감일</td><td>내 판정</td></tr></table></div></div>
+<p>'마감일'과 '내 판정'은 사람이 채웁니다. 두 RSS 모두 마감일을 따로 주지 않습니다.</p>
+<h2 id="s3">메이크에서 잇기</h2>
+<ol class="st">
+<li><label><input type="checkbox" id="c3"><span class="no">1</span><span class="tx">새 자동화를 만들고 이름을 '자동화 7 공고 모으기'로 바꾸세요.</span></label></li>
+<li><label><input type="checkbox" id="c4"><span class="no">2</span><span class="tx">첫 모듈로 <code>RSS</code>를 찾아 'Watch RSS Feed Items'(새 글 지켜보기)를 고르세요.</span></label></li>
+<li><label><input type="checkbox" id="c5"><span class="no">3</span><span class="tx">'URL' 칸에 위에서 고른 주소를 붙여 넣으세요.</span></label></li>
+<li><label><input type="checkbox" id="c6"><span class="no">4</span><span class="tx">'Maximum number of returned items'(최대 개수)는 시험하는 동안 3으로 두고 저장하세요. 'Choose where to start'(시작할 곳)를 물으면 'All'(전부)을 고르세요.</span></label></li>
+<li><label><input type="checkbox" id="c7"><span class="no">5</span><span class="tx">모듈을 오른쪽 클릭해 'Run this module'(이 모듈 실행)을 누르고, 풍선을 눌러 제목, 링크, 날짜를 확인하세요.</span></label></li>
+<li><label><input type="checkbox" id="c8"><span class="no">6</span><span class="tx">오른쪽에 'Make AI Toolkit'의 'Simple Text Prompt'를 붙이고 모델은 작은 것을 고르세요.</span></label></li>
+<li><label><input type="checkbox" id="c9"><span class="no">7</span><span class="tx">아래 지시문을 넣고 '내 조건'의 대괄호를 내 사정으로 바꾼 뒤, <code>[제목]</code> 자리에 RSS의 제목을 끼워 넣으세요.</span></label></li>
+</ol>
+<p>공고 제목만 보고 갈래를 나누게 하는 지시문입니다.</p>
+<div class="box pr"><div class="bh"><span>지시문</span><button class="cp" type="button" data-t="아래 공고 제목을 보고 신청 대상을 분류해 주세요.
+
+제목: [제목]
+내 조건: [사업자등록 없음, 서울 거주, 직장인]
+
+규칙
+- &#x27;개인 가능&#x27;, &#x27;기업만&#x27;, &#x27;조건 안 맞음&#x27;, &#x27;모름&#x27; 가운데 하나를 먼저 쓰고, 이유를 20자 안으로 붙여 주세요.
+- 제목에 다른 지역만 된다고 적혀 있는 것처럼 내 조건과 분명히 어긋나면 &#x27;조건 안 맞음&#x27;이라고 써 주세요.
+- 제목에 적힌 말로만 판단하고, 자격이나 마감일을 짐작하지 마세요.
+- 기업이나 기관만 대상인 것이 분명할 때만 &#x27;기업만&#x27;, 헷갈리면 &#x27;모름&#x27;입니다.
+- &#x27;기업만&#x27;과 &#x27;조건 안 맞음&#x27;이라는 말은 다른 분류의 이유에 쓰지 마세요.
+- 수상 소식이나 행사 후기는 &#x27;공고 아님&#x27;이라고만 써 주세요.">복사</button></div><pre>아래 공고 제목을 보고 신청 대상을 분류해 주세요.
+
+제목: <mark>[제목]</mark>
+내 조건: <mark>[사업자등록 없음, 서울 거주, 직장인]</mark>
+
+규칙
+- &#x27;개인 가능&#x27;, &#x27;기업만&#x27;, &#x27;조건 안 맞음&#x27;, &#x27;모름&#x27; 가운데 하나를 먼저 쓰고, 이유를 20자 안으로 붙여 주세요.
+- 제목에 다른 지역만 된다고 적혀 있는 것처럼 내 조건과 분명히 어긋나면 &#x27;조건 안 맞음&#x27;이라고 써 주세요.
+- 제목에 적힌 말로만 판단하고, 자격이나 마감일을 짐작하지 마세요.
+- 기업이나 기관만 대상인 것이 분명할 때만 &#x27;기업만&#x27;, 헷갈리면 &#x27;모름&#x27;입니다.
+- &#x27;기업만&#x27;과 &#x27;조건 안 맞음&#x27;이라는 말은 다른 분류의 이유에 쓰지 마세요.
+- 수상 소식이나 행사 후기는 &#x27;공고 아님&#x27;이라고만 써 주세요.</pre></div>
+<p><b>예시 답</b></p>
+<div class="tw"><table><thead><tr><th>제목</th><th>예시 답</th></tr></thead><tbody><tr><td>2027년도 중소기업 정책자금 융자계획 공고</td><td>기업만 - 중소기업 대상</td></tr><tr><td>2027년도 5극3특 성장엔진 사업화 지원사업 모집공고</td><td>모름 - 대상이 제목에 없음</td></tr></tbody></table></div>
+<p>제목만 읽으므로 '모름'이 많이 나옵니다. '개인 가능'도 자격은 직접 확인합니다.</p>
+<ol class="st">
+<li><label><input type="checkbox" id="c10"><span class="no">8</span><span class="tx">오른쪽 '+'를 눌러 구글 시트의 'Add a Row'(행 추가)를 붙이고 날짜, 제목, 링크, AI 답을 맞는 열에 넣으세요.</span></label></li>
+<li><label><input type="checkbox" id="c11"><span class="no">9</span><span class="tx">그다음에 지메일 'Create a draft email'(메일 초안 만들기)을 붙이고, 받는 사람에 내 주소를 넣으세요.</span></label></li>
+<li><label><input type="checkbox" id="c12"><span class="no">10</span><span class="tx">제목과 본문을 아래 예시처럼 채우세요.</span></label></li>
+</ol>
+<div class="box ex"><div class="bh"><span>예시</span></div><pre>제목: [공고 확인] 시흥시 봄편 쓰담글판 문안 공모전
+분류: 개인 가능 - 제목에 문안 공모전이라고 적혀 있음
+올라온 날: 2026-12-21
+링크: (공고 주소)
+마감일: 링크를 열어 직접 적기</pre></div>
+<ol class="st">
+<li><label><input type="checkbox" id="c13"><span class="no">11</span><span class="tx">시트와 지메일을 잇는 점선을 눌러 필터 창을 여세요. 필터는 조건에 맞는 것만 다음으로 보냅니다.</span></label></li>
+<li><label><input type="checkbox" id="c14"><span class="no">12</span><span class="tx">'Condition'(조건) 칸에 AI의 답을 끼우고, 조건은 'Text operators: Does not contain'(이 글자가 들어 있지 않음)으로 바꾼 뒤, 아래 칸에 '기업만'을 적으세요.</span></label></li>
+<li><label><input type="checkbox" id="c15"><span class="no">13</span><span class="tx">'Add AND rule'(그리고 조건 더하기)을 눌러 '조건 안 맞음'을 같은 방법으로 넣으세요.</span></label></li>
+<li><label><input type="checkbox" id="c16"><span class="no">14</span><span class="tx">'Add AND rule'을 한 번 더 눌러 '공고 아님'도 넣고 저장하세요.</span></label></li>
+</ol>
+<p>옆의 'Add OR rule'(또는 조건 더하기)은 누르지 않습니다. 하나만 맞아도 지나가서 버릴 공고까지 초안이 됩니다.</p>
+<figure><img src="../assets/ch09-filter.svg" alt="세 가지 말이 모두 없을 때만 메일 초안으로 넘깁니다" loading="lazy"><figcaption>세 가지 말이 모두 없을 때만 메일 초안으로 넘깁니다. 예시 화면. Make 도움말, 2026-12-22 확인</figcaption></figure>
+<ol class="st">
+<li><label><input type="checkbox" id="c17"><span class="no">15</span><span class="tx">RSS의 시작할 곳을 <a href="01.html">3장</a>처럼 'All'(전부)로 다시 고르고 'Run once'(한 번 실행)를 누르세요.</span></label></li>
+<li><label><input type="checkbox" id="c18"><span class="no">16</span><span class="tx">시트에 쌓인 줄과 지메일 초안을 견주어, '기업만', '조건 안 맞음', '공고 아님'이 초안에서 빠졌는지 보세요.</span></label></li>
+<li><label><input type="checkbox" id="c19"><span class="no">17</span><span class="tx">시험으로 쌓인 줄과 초안을 지우세요.</span></label></li>
+<li><label><input type="checkbox" id="c20"><span class="no">18</span><span class="tx">RSS의 최대 개수를 10으로 올리세요.</span></label></li>
+<li><label><input type="checkbox" id="c21"><span class="no">19</span><span class="tx">시작할 곳을 'From now on'(지금부터)으로 바꾸세요.</span></label></li>
+<li><label><input type="checkbox" id="c22"><span class="no">20</span><span class="tx">실행 주기를 'Weekdays (Mon-Fri)'(평일)로 바꾸고 아침 시각을 고른 뒤, 'Run once' 옆의 'Save'(저장)를 누르고 스위치를 켜세요.</span></label></li>
+</ol>
+<p>나머지 주소도 받으려면 'Options &gt; Clone'(복제)으로 이 자동화를 복사해 주소만 바꿉니다. 뉴스는 월요일마다 한 번이면 됩니다. 두 개를 켜면 무료로 켜 둘 수 있는 자리를 모두 씁니다. 다른 자동화를 켜 두었다면, 뉴스는 시트에 새 탭을 만들고 A1에 아래 함수를 넣어 모읍니다.</p>
+<div class="box fn"><div class="bh"><span>함수</span></div><div class="fr"><code>=IMPORTFEED(&quot;https://news.google.com/rss/search?q=공모전+모집&amp;hl=ko&amp;gl=KR&amp;ceid=KR:ko&quot;,&quot;items&quot;,TRUE,10)</code><button class="cp" type="button" data-t="=IMPORTFEED(&quot;https://news.google.com/rss/search?q=공모전+모집&amp;hl=ko&amp;gl=KR&amp;ceid=KR:ko&quot;,&quot;items&quot;,TRUE,10)">복사</button></div></div>
+<p>크레딧은 메이크가 사용량을 재는 단위입니다. 두 자동화를 모두 켜도 한 달 약 508크레딧으로, 무료 한도 1,000 안에 듭니다. 평일 하루 공고 5건, 한 주 뉴스 10건을 읽고 절반쯤 초안으로 남긴다고 어림한 값입니다.</p>
+<h2 id="s4">결과 확인</h2>
+<ul>
+<li>공고 페이지를 열어 새 공고가 시트에 빠짐없이 왔는지, 이튿날 같은 링크가 또 쌓이지 않는지 봅니다.</li>
+<li>'기업만'으로 빠진 제목도 첫 두 주는 모두 읽습니다. 잘못 빠진 것이 있으면 지시문을 고칩니다.</li>
+</ul>
+<p><b>날짜는 꼭 시험합니다.</b> 중소벤처기업부 RSS의 날짜는 표준 모양과 다르고 시간대 표시도 없어, 도구가 읽지 못하거나 몇 시간 어긋날 수 있습니다. 날짜가 틀리면 그 칸은 비워 둡니다. 새 글을 아예 알아채지 못하면 앞의 <code>IMPORTFEED</code> 함수에 중소벤처기업부 주소를 넣어 목록만 받습니다.</p>
+<h2 id="s5">마감일 적기</h2>
+<p>초안이 온 공고는 링크를 열어 대상, 마감, 제출 서류를 확인합니다. 응모할 것만 '부업 계산서'의 '할 일' 탭에 옮깁니다. 마감일 오후 4시에 닫는 사업도 있으므로 시각까지 적습니다.</p>
+<h2 id="s6">잘 안 될 때</h2>
+<ul>
+<li>초안이 하나도 없으면 필터 조건이 반대인지 봅니다. 버릴 공고까지 초안으로 오면 13·14단계에서 'Add OR rule'을 누르지 않았는지 봅니다.</li>
+<li>지메일 연결이 막히면 시트에 쌓는 데까지만 쓰고 아침에 시트를 엽니다.</li>
+</ul>
+<p class="safe"><b>안전 체크</b>: 주민등록번호와 연락처는 지시문과 시트에 넣지 않습니다. 자동화는 공고를 알리기만 하고 신청은 하지 않습니다.</p><div class="nx"><a href="06.html">← 자동화 6</a><a href="08.html">자동화 8 →</a></div></div></main>
+<footer><div>『AI 시대, 돈이 쌓이는 부업』의 실습 페이지입니다. 책 속 숫자와 가게는 연습용으로 지어낸 것입니다. 체크한 단계는 지금 쓰는 브라우저에만 저장됩니다.</div></footer><script src="../assets/app.js"></script></body></html>

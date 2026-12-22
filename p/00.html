@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>준비. 부업 계산서 시트</title><meta name="description" content="들어온 돈, 나간 돈, 쓴 시간을 적으면 남는 돈과 시간당 금액이 나옵니다."><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"></head>
+<body data-p="00"><nav class="top"><div><a href="../index.html">부업 실습</a><a href="../index.html#list">실습 목록</a><a href="../prompts.html">지시문 모음</a></div></nav>
+<main><div class="doc"><h1>준비. 부업 계산서 시트</h1><p class="lead">들어온 돈, 나간 돈, 쓴 시간을 적으면 남는 돈과 시간당 금액이 나옵니다.</p><div class="meta"><span>책 1장</span><span>구글 시트</span></div><div class="prog"><span></span><progress max="14" value="0" aria-label="끝낸 단계"></progress><button type="button">표시 지우기</button></div><div class="toc"><a href="#s1">장부 탭</a><a href="#s2">월말 탭</a><a href="#s3">할 일 탭</a><a href="#s4">결과 확인</a><a href="#s5">적을 때 지킬 것</a><a href="#s6">잘 안 될 때</a></div><p><b>목표</b>: 돈과 시간을 적으면 종류별로 남는 돈과 시간당 금액이 나오는 표를 만듭니다. 뒤의 모든 장이 이 시트를 씁니다.</p>
+<p><b>준비물</b>: 구글 계정과 컴퓨터. 비용은 0원입니다. 엑셀에 익숙하더라도 구글 시트로 만듭니다. 뒤의 자동화가 구글 시트를 읽기 때문입니다.</p>
+<div class="call"><p><b>완성본으로 시작하기.</b> 구글 계정으로 로그인하고 '사본 만들기'를 누르면 내 드라이브에 저장됩니다.</p><p class="acts"><a class="go" href="https://docs.google.com/spreadsheets/d/1vkL2t7AggYZS5E0UKLvUn_Ic-wj5eAaZXchYJad3Q_4/copy">구글 시트 사본 만들기</a> <a class="go sub" href="../files/side-income-sheet.xlsx">엑셀 파일 받기</a></p></div>
+<p>아래에서 만드는 '장부', '월말', '할 일' 탭이 들어 있고, 12장의 검산 칸과 14장의 '점검' 탭도 미리 넣어 두었습니다. 연습용 다섯 줄도 있으니 '결과 확인'부터 이어서 봅니다. 함수의 뜻을 알고 싶다면 한 번은 직접 만들어 봅니다.</p>
+<p><b>컴퓨터가 없다면</b> 종이나 휴대폰 메모에 날짜, 종류, 들어온 돈, 나간 돈, 쓴 시간(분)만 적습니다. 한 줄은 이렇게 씁니다.</p>
+<div class="box ex"><pre>12/5 | 쇼핑몰 | 들어온 돈 20,000 | 나간 돈 4,334 | 90분</pre></div>
+<p>한 달이 끝나면 들어온 돈에서 나간 돈을 뺍니다. 쓴 시간은 모두 더해 60으로 나누면 시간이 됩니다. 남은 돈을 그 시간으로 나눈 값이 시간당 금액입니다. 43,620원이 남고 1,200분을 썼다면 1,200 ÷ 60은 20시간, 43,620 ÷ 20은 2,181원입니다. 시트는 컴퓨터를 쓸 수 있을 때 옮깁니다.</p>
+<h2 id="s1">장부 탭</h2>
+<ol class="st">
+<li><label><input type="checkbox" id="c1"><span class="no">1</span><span class="tx">컴퓨터에서 <code>sheets.google.com</code>을 열어 구글 계정으로 로그인하세요. 새 스프레드시트를 만들고 이름을 '부업 계산서'로 바꾸세요.</span></label></li>
+<li><label><input type="checkbox" id="c2"><span class="no">2</span><span class="tx">아래쪽 탭 이름을 '장부'로 바꾸세요.</span></label></li>
+<li><label><input type="checkbox" id="c3"><span class="no">3</span><span class="tx">A1부터 G1까지 머리글을 한 칸에 하나씩 적으세요.</span></label></li>
+</ol>
+<div class="box"><div class="bh"><span>시트에 넣을 한 줄</span><span class="hint">첫 칸에 붙이면 칸마다 나뉩니다.</span><button class="cp" type="button" data-t="날짜	종류	항목	들어온 돈	나간 돈	쓴 시간(분)	메모">복사</button></div><div class="tw"><table><tr><td>날짜</td><td>종류</td><td>항목</td><td>들어온 돈</td><td>나간 돈</td><td>쓴 시간(분)</td><td>메모</td></tr></table></div></div>
+<ol class="st">
+<li><label><input type="checkbox" id="c4"><span class="no">4</span><span class="tx">B2부터 아래 칸들을 선택하고 '삽입'의 드롭다운을 고르세요.</span></label></li>
+<li><label><input type="checkbox" id="c5"><span class="no">5</span><span class="tx">선택지에 블로그, 콘텐츠, 전자책·양식, 쇼핑몰, 공모전·지원사업, 경품·체험단, 가게 대행, 공통을 넣으세요. 여러 부업에 함께 쓰는 도구비는 '공통'입니다.</span></label></li>
+</ol>
+<h2 id="s2">월말 탭</h2>
+<ol class="st">
+<li><label><input type="checkbox" id="c6"><span class="no">1</span><span class="tx">탭을 하나 더 만들고 이름을 '월말'로 바꾸세요.</span></label></li>
+<li><label><input type="checkbox" id="c7"><span class="no">2</span><span class="tx">A1에 '달'을 적고, B1에 보고 싶은 달의 1일을 <code>2027-01-01</code>처럼 적으세요.</span></label></li>
+<li><label><input type="checkbox" id="c8"><span class="no">3</span><span class="tx">A3부터 F3까지 종류, 들어온 돈, 나간 돈, 남는 돈, 쓴 시간, 시간당 금액을 적으세요.</span></label></li>
+<li><label><input type="checkbox" id="c9"><span class="no">4</span><span class="tx">A4부터 A11까지 드롭다운에 넣은 여덟 이름을 똑같이 적으세요.</span></label></li>
+<li><label><input type="checkbox" id="c10"><span class="no">5</span><span class="tx">4행에 아래 함수를 넣으세요. 줄 앞의 <code>B4:</code>는 넣을 칸을 알리는 표시이므로 <code>=</code>부터 붙여 넣습니다.</span></label></li>
+</ol>
+<div class="box fn"><div class="bh"><span>함수</span><span class="hint">한꺼번에 복사해 B4 칸에 붙여도 됩니다.</span><button class="cp" type="button" data-t="=SUMIFS(&#x27;장부&#x27;!$D$2:$D,&#x27;장부&#x27;!$B$2:$B,$A4,&#x27;장부&#x27;!$A$2:$A,&quot;&gt;=&quot;&amp;$B$1,&#x27;장부&#x27;!$A$2:$A,&quot;&lt;&quot;&amp;EDATE($B$1,1))	=SUMIFS(&#x27;장부&#x27;!$E$2:$E,&#x27;장부&#x27;!$B$2:$B,$A4,&#x27;장부&#x27;!$A$2:$A,&quot;&gt;=&quot;&amp;$B$1,&#x27;장부&#x27;!$A$2:$A,&quot;&lt;&quot;&amp;EDATE($B$1,1))	=B4-C4	=SUMIFS(&#x27;장부&#x27;!$F$2:$F,&#x27;장부&#x27;!$B$2:$B,$A4,&#x27;장부&#x27;!$A$2:$A,&quot;&gt;=&quot;&amp;$B$1,&#x27;장부&#x27;!$A$2:$A,&quot;&lt;&quot;&amp;EDATE($B$1,1))/60	=IF(E4=0,&quot;&quot;,ROUND(D4/E4,0))">모두 복사</button></div><div class="fr"><b>B4</b><code>=SUMIFS(&#x27;장부&#x27;!$D$2:$D,&#x27;장부&#x27;!$B$2:$B,$A4,&#x27;장부&#x27;!$A$2:$A,&quot;&gt;=&quot;&amp;$B$1,&#x27;장부&#x27;!$A$2:$A,&quot;&lt;&quot;&amp;EDATE($B$1,1))</code><button class="cp" type="button" data-t="=SUMIFS(&#x27;장부&#x27;!$D$2:$D,&#x27;장부&#x27;!$B$2:$B,$A4,&#x27;장부&#x27;!$A$2:$A,&quot;&gt;=&quot;&amp;$B$1,&#x27;장부&#x27;!$A$2:$A,&quot;&lt;&quot;&amp;EDATE($B$1,1))">복사</button></div><div class="fr"><b>C4</b><code>=SUMIFS(&#x27;장부&#x27;!$E$2:$E,&#x27;장부&#x27;!$B$2:$B,$A4,&#x27;장부&#x27;!$A$2:$A,&quot;&gt;=&quot;&amp;$B$1,&#x27;장부&#x27;!$A$2:$A,&quot;&lt;&quot;&amp;EDATE($B$1,1))</code><button class="cp" type="button" data-t="=SUMIFS(&#x27;장부&#x27;!$E$2:$E,&#x27;장부&#x27;!$B$2:$B,$A4,&#x27;장부&#x27;!$A$2:$A,&quot;&gt;=&quot;&amp;$B$1,&#x27;장부&#x27;!$A$2:$A,&quot;&lt;&quot;&amp;EDATE($B$1,1))">복사</button></div><div class="fr"><b>D4</b><code>=B4-C4</code><button class="cp" type="button" data-t="=B4-C4">복사</button></div><div class="fr"><b>E4</b><code>=SUMIFS(&#x27;장부&#x27;!$F$2:$F,&#x27;장부&#x27;!$B$2:$B,$A4,&#x27;장부&#x27;!$A$2:$A,&quot;&gt;=&quot;&amp;$B$1,&#x27;장부&#x27;!$A$2:$A,&quot;&lt;&quot;&amp;EDATE($B$1,1))/60</code><button class="cp" type="button" data-t="=SUMIFS(&#x27;장부&#x27;!$F$2:$F,&#x27;장부&#x27;!$B$2:$B,$A4,&#x27;장부&#x27;!$A$2:$A,&quot;&gt;=&quot;&amp;$B$1,&#x27;장부&#x27;!$A$2:$A,&quot;&lt;&quot;&amp;EDATE($B$1,1))/60">복사</button></div><div class="fr"><b>F4</b><code>=IF(E4=0,&quot;&quot;,ROUND(D4/E4,0))</code><button class="cp" type="button" data-t="=IF(E4=0,&quot;&quot;,ROUND(D4/E4,0))">복사</button></div></div>
+<ol class="st">
+<li><label><input type="checkbox" id="c11"><span class="no">6</span><span class="tx">B4부터 F4까지 선택해 11행까지 아래로 끌어 복사하세요.</span></label></li>
+<li><label><input type="checkbox" id="c12"><span class="no">7</span><span class="tx">A12에 '합계'를 적고 아래 함수를 넣으세요.</span></label></li>
+</ol>
+<div class="box fn"><div class="bh"><span>함수</span><span class="hint">한꺼번에 복사해 B12 칸에 붙여도 됩니다.</span><button class="cp" type="button" data-t="=SUM(B4:B11)	=SUM(C4:C11)	=B12-C12	=SUM(E4:E11)	=IF(E12=0,&quot;&quot;,ROUND(D12/E12,0))">모두 복사</button></div><div class="fr"><b>B12</b><code>=SUM(B4:B11)</code><button class="cp" type="button" data-t="=SUM(B4:B11)">복사</button></div><div class="fr"><b>C12</b><code>=SUM(C4:C11)</code><button class="cp" type="button" data-t="=SUM(C4:C11)">복사</button></div><div class="fr"><b>D12</b><code>=B12-C12</code><button class="cp" type="button" data-t="=B12-C12">복사</button></div><div class="fr"><b>E12</b><code>=SUM(E4:E11)</code><button class="cp" type="button" data-t="=SUM(E4:E11)">복사</button></div><div class="fr"><b>F12</b><code>=IF(E12=0,&quot;&quot;,ROUND(D12/E12,0))</code><button class="cp" type="button" data-t="=IF(E12=0,&quot;&quot;,ROUND(D12/E12,0))">복사</button></div></div>
+<p><code>SUMIFS</code>는 종류가 같고 날짜가 그달에 드는 줄만 더합니다. '장부' 탭에는 분으로 적고 '월말' 탭에서는 60으로 나눠 시간으로 봅니다. 쓴 시간이 0이면 시간당 금액은 비워 둡니다.</p>
+<h2 id="s3">할 일 탭</h2>
+<ol class="st">
+<li><label><input type="checkbox" id="c13"><span class="no">1</span><span class="tx">탭을 하나 더 만들고 이름을 '할 일'로 바꾸세요.</span></label></li>
+<li><label><input type="checkbox" id="c14"><span class="no">2</span><span class="tx">A1부터 E1까지 마감, 종류, 할 일, 상태, 링크를 적으세요.</span></label></li>
+</ol>
+<p>이 탭은 아직 비워 둡니다. 2장에서 첫 점검 날짜와 판단하는 날짜를 여기에 적습니다.</p>
+<h2 id="s4">결과 확인</h2>
+<p>앞의 위탁판매 가게 숫자로 만든 연습용 다섯 줄을 '장부' 탭에 넣습니다.</p>
+<div class="box"><div class="bh"><span>연습용 줄</span><span class="hint">A2 칸에 붙입니다. 머리글은 빼고 복사됩니다.</span><button class="cp" type="button" data-t="2027-01-05	쇼핑몰	판매 15개	300000		
+2027-01-05	쇼핑몰	상품값·배송비		225000	
+2027-01-05	쇼핑몰	수수료·광고·반품		31380	
+2027-01-31	쇼핑몰	등록·문의·발주			1200
+2027-02-01	쇼핑몰	다음 달 연습	10000		">복사</button></div><div class="tw"><table><thead><tr><th>날짜</th><th>종류</th><th>항목</th><th class=n>들어온 돈</th><th class=n>나간 돈</th><th class=n>쓴 시간(분)</th></tr></thead><tbody><tr><td>2027-01-05</td><td>쇼핑몰</td><td>판매 15개</td><td class=n>300000</td><td class=n></td><td class=n></td></tr><tr><td>2027-01-05</td><td>쇼핑몰</td><td>상품값·배송비</td><td class=n></td><td class=n>225000</td><td class=n></td></tr><tr><td>2027-01-05</td><td>쇼핑몰</td><td>수수료·광고·반품</td><td class=n></td><td class=n>31380</td><td class=n></td></tr><tr><td>2027-01-31</td><td>쇼핑몰</td><td>등록·문의·발주</td><td class=n></td><td class=n></td><td class=n>1200</td></tr><tr><td>2027-02-01</td><td>쇼핑몰</td><td>다음 달 연습</td><td class=n>10000</td><td class=n></td><td class=n></td></tr></tbody></table></div></div>
+<p>'월말' 탭의 쇼핑몰 줄에 300000, 256380, 43620, 20, 2181이 나오면 맞습니다. 2월 1일의 1만 원은 더해지지 않아야 합니다. B1을 <code>2027-02-01</code>로 바꾸면 들어온 돈이 10000으로 바뀝니다. 확인한 뒤 연습용 줄은 내용만 지우고, 새 기록을 2행부터 적습니다.</p>
+<h2 id="s5">적을 때 지킬 것</h2>
+<ul>
+<li>날짜는 입금된 날 대신 <b>팔린 날</b>로 통일합니다. 그래야 매출과 상품값이 같은 달에 놓입니다. 아직 입금되지 않았으면 메모에 '입금 전'이라고 씁니다.</li>
+<li>들어온 돈에는 수수료나 세금을 떼기 전 금액을 적습니다. 수수료는 나간 돈에, 미리 뗀 세금은 메모에 적습니다.</li>
+<li>돈이 오가지 않은 날에도 쓴 시간은 적습니다.</li>
+<li>'장부' 탭 중간에 빈 줄을 두지 않습니다. 나중에 붙일 자동화가 빈 줄 아래를 읽지 못합니다.</li>
+</ul>
+<h2 id="s6">잘 안 될 때</h2>
+<ul>
+<li>결과가 모두 0이면 B1이 그달 1일인지, 날짜가 글자로 들어가지 않았는지 봅니다. 두 번 눌러 달력이 뜨면 날짜로 읽힌 것입니다.</li>
+<li>한 종류만 0이면 두 탭의 종류 이름에 띄어쓰기나 가운뎃점 차이가 있는지 봅니다.</li>
+<li><code>#REF!</code>가 나오면 탭 이름이 함수 속 '장부'와 같은지 봅니다.</li>
+</ul>
+<p class="safe"><b>안전 체크</b>: 구매자의 이름, 전화번호, 주소는 이 시트에 적지 않습니다. 필요하면 주문 번호만 메모에 남깁니다.</p><div class="nx"><span></span><a href="01.html">자동화 1 →</a></div></div></main>
+<footer><div>『AI 시대, 돈이 쌓이는 부업』의 실습 페이지입니다. 책 속 숫자와 가게는 연습용으로 지어낸 것입니다. 체크한 단계는 지금 쓰는 브라우저에만 저장됩니다.</div></footer><script src="../assets/app.js"></script></body></html>

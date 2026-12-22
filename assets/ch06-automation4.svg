@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img">
+<title>메일 주소는 AI에 넘기지 않습니다</title>
+<desc>구글 폼 문의가 시트에 쌓이고 문의 종류와 내용만 AI를 거쳐 답장 본문이 된다. 메일 주소는 AI를 거치지 않고 지메일 초안의 받는 사람으로 간다. 사람이 읽고 보낸다.</desc>
+<style>
+ text{font-family:Pretendard,-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif}
+ .paper{fill:#fff}.panel{fill:#f3f6f7}.tint{fill:#dcebf0}.fa{fill:#12455a}.fb{fill:#f28b50}.fm{fill:#a9b4b9}
+ .ink{fill:#1b2428}.soft{fill:#59666c}.accent{fill:#12455a}.onacc{fill:#fff}
+ .line{fill:none;stroke:#a9b4b9;stroke-width:1.5}.la{fill:none;stroke:#12455a;stroke-width:2}.lb{fill:none;stroke:#f28b50;stroke-width:2}
+ @media (prefers-color-scheme:dark){.paper{fill:#151b1e}.panel{fill:#1e272b}.tint{fill:#1f3b46}.fa{fill:#6fb6cf}.fm{fill:#66747a}
+ .ink{fill:#eef2f3}.soft{fill:#a9b4b9}.accent{fill:#8cc9de}.onacc{fill:#0d1a1f}.line{stroke:#66747a}.la{stroke:#6fb6cf}}
+</style>
+<rect class="paper" width="720" height="500"/>
+<text x="32" y="58" class="ink" font-size="28" font-weight="700">메일 주소는 AI에 넘기지 않습니다</text>
+<text x="32" y="92" class="soft" font-size="19">자동화 4. 초안까지 자동, 보내기는 사람</text>
+<rect x="32" y="196" width="112" height="60" class="line" rx="8"/>
+<text x="88" y="233" class="ink" font-size="21" text-anchor="middle" font-weight="700">구글 폼</text>
+<path d="M150 226L172 226M164.3 221.3L172 226L164.3 230.7" class="la" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="180" y="122" width="152" height="220" class="panel" rx="12"/>
+<text x="256" y="156" class="ink" font-size="21" text-anchor="middle" font-weight="700">구글 시트</text>
+<rect x="194" y="174" width="124" height="44" class="tint" rx="6"/>
+<text x="256" y="203" class="ink" font-size="19" text-anchor="middle">문의 종류</text>
+<rect x="194" y="224" width="124" height="44" class="tint" rx="6"/>
+<text x="256" y="253" class="ink" font-size="19" text-anchor="middle">문의 내용</text>
+<rect x="194" y="284" width="124" height="44" class="paper" rx="6"/>
+<text x="256" y="313" class="ink" font-size="19" text-anchor="middle">메일 주소</text>
+<path d="M338 221L360 221M352.3 216.3L360 221L352.3 225.7" class="la" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="368" y="184" width="118" height="74" class="fa" rx="10"/>
+<text x="427" y="228" class="onacc" font-size="21" text-anchor="middle" font-weight="700">AI 답장</text>
+<path d="M492 221L514 221M506.3 216.3L514 221L506.3 225.7" class="la" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="522" y="122" width="166" height="220" class="panel" rx="12"/>
+<text x="605" y="156" class="ink" font-size="21" text-anchor="middle" font-weight="700">지메일 초안</text>
+<rect x="536" y="174" width="138" height="94" class="tint" rx="6"/>
+<text x="605" y="228" class="ink" font-size="19" text-anchor="middle">본문</text>
+<rect x="536" y="284" width="138" height="44" class="paper" rx="6"/>
+<text x="605" y="313" class="ink" font-size="19" text-anchor="middle">받는 사람</text>
+<path d="M338 306H510" class="lb" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M500 306L514 306M506.3 301.3L514 306L506.3 310.7" class="lb" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="427" y="334" class="ink" font-size="19" text-anchor="middle" font-weight="700">AI를 안 거침</text>
+<path d="M605 348L605 376M609.7 368.3L605 376L600.3 368.3" class="la" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="398" y="384" width="290" height="60" class="la" rx="10"/>
+<text x="543" y="421" class="ink" font-size="21" text-anchor="middle" font-weight="700">사람이 읽고 보내기</text>
+<text x="32" y="476" class="soft" font-size="19">저자 정리</text>
+</svg>
