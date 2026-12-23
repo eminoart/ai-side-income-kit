@@ -19,7 +19,7 @@
 | [점검. 월말 검산과 8주 점검](https://eminoart.github.io/ai-side-income-kit/p/10.html) | 장부가 맞는지 검산하고, 4주씩 나눠 이어 갈지 판단할 숫자를 봅니다. | 12·14장 |
 
 - [지시문 모음](https://eminoart.github.io/ai-side-income-kit/prompts.html): 책에 나오는 AI 지시문 34개
-- [부업 계산서 엑셀 파일](files/side-income-sheet.xlsx) 또는 [구글 시트 사본 만들기](https://docs.google.com/spreadsheets/d/1vkL2t7AggYZS5E0UKLvUn_Ic-wj5eAaZXchYJad3Q_4/copy)
+- [부업 계산서 엑셀 파일](docs/files/side-income-sheet.xlsx) 또는 [구글 시트 사본 만들기](https://docs.google.com/spreadsheets/d/1vkL2t7AggYZS5E0UKLvUn_Ic-wj5eAaZXchYJad3Q_4/copy)
 
 ## 준비물
 
