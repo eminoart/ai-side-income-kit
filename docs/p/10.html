@@ -8,6 +8,7 @@
 =COUNTA(&#x27;장부&#x27;!$A$2:$A)-COUNT(&#x27;장부&#x27;!$A$2:$A)">모두 복사</button></div><div class="fr"><b>H4</b><code>=SUMIFS(&#x27;장부&#x27;!$D$2:$D,&#x27;장부&#x27;!$A$2:$A,&quot;&gt;=&quot;&amp;$B$1,&#x27;장부&#x27;!$A$2:$A,&quot;&lt;&quot;&amp;EDATE($B$1,1))-B12</code><button class="cp" type="button" data-t="=SUMIFS(&#x27;장부&#x27;!$D$2:$D,&#x27;장부&#x27;!$A$2:$A,&quot;&gt;=&quot;&amp;$B$1,&#x27;장부&#x27;!$A$2:$A,&quot;&lt;&quot;&amp;EDATE($B$1,1))-B12">복사</button></div><div class="fr"><b>H5</b><code>=SUMIFS(&#x27;장부&#x27;!$E$2:$E,&#x27;장부&#x27;!$A$2:$A,&quot;&gt;=&quot;&amp;$B$1,&#x27;장부&#x27;!$A$2:$A,&quot;&lt;&quot;&amp;EDATE($B$1,1))-C12</code><button class="cp" type="button" data-t="=SUMIFS(&#x27;장부&#x27;!$E$2:$E,&#x27;장부&#x27;!$A$2:$A,&quot;&gt;=&quot;&amp;$B$1,&#x27;장부&#x27;!$A$2:$A,&quot;&lt;&quot;&amp;EDATE($B$1,1))-C12">복사</button></div><div class="fr"><b>H6</b><code>=COUNTA(&#x27;장부&#x27;!$A$2:$A)-COUNT(&#x27;장부&#x27;!$A$2:$A)</code><button class="cp" type="button" data-t="=COUNTA(&#x27;장부&#x27;!$A$2:$A)-COUNT(&#x27;장부&#x27;!$A$2:$A)">복사</button></div></div>
 <p>셋 다 0이면 맞습니다. H4나 H5가 0이 아니면 장부의 종류 이름이 '월말' 탭과 다르거나 비어 있는 줄이 있습니다. H6이 0이 아니면 날짜가 글자로 들어간 줄이 그만큼 있습니다.</p>
 <p>다른 달을 보려면 B1의 날짜만 바꿉니다. 정산서와 영수증은 세금 신고 때 쓰도록 달마다 폴더 하나에 모아 둡니다.</p>
+<figure><img src="../assets/ch12-shot-check.png" alt="검산 칸 H4, H5, H6이 모두 0이면 장부가 맞습니다" loading="lazy"><figcaption>검산 칸 H4, H5, H6이 모두 0이면 장부가 맞습니다. (실제 화면, 2026년 12월)</figcaption></figure>
 <h2 id="s2">점검 탭</h2>
 <p>'월말' 탭은 한 달씩 보여 줍니다. 4주씩 나눈 숫자를 보려면 탭을 하나 더 만듭니다.</p>
 <ol class="st">

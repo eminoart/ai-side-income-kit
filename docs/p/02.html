@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>자동화 2. 글감에서 블로그 초안까지</title><meta name="description" content="시트에 글감 한 줄을 넣으면 개요와 초안이 든 문서가 생깁니다."><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"></head>
 <body data-p="02"><nav class="top"><div><a href="../index.html">부업 실습</a><a href="../index.html#list">실습 목록</a><a href="../prompts.html">지시문 모음</a></div></nav>
-<main><div class="doc"><h1>자동화 2. 글감에서 블로그 초안까지</h1><p class="lead">시트에 글감 한 줄을 넣으면 개요와 초안이 든 문서가 생깁니다.</p><div class="meta"><span>책 4장</span><span>시트 → AI → 문서</span></div><div class="prog"><span></span><progress max="19" value="0" aria-label="끝낸 단계"></progress><button type="button">표시 지우기</button></div><p class="call">메이크 화면은 영어입니다. 메뉴 이름은 2026년 12월 공식 도움말을 보고 적었습니다. 화면이 바뀌어 이름이 다르면 뜻이 같은 것을 고르세요. 메이크가 처음이면 <a href="01.html">자동화 1</a>부터 합니다. '3장처럼'이라고 나오는 곳도 자동화 1을 보면 됩니다.</p><div class="toc"><a href="#s1">시트 준비</a><a href="#s2">메이크에서 잇기</a><a href="#s3">결과 확인</a><a href="#s4">잘 안 될 때</a></div><p><b>목표</b>: 시트에 글감 한 줄을 넣으면 개요와 초안이 든 구글 문서가 생깁니다.</p>
+<main><div class="doc"><h1>자동화 2. 글감에서 블로그 초안까지</h1><p class="lead">시트에 글감 한 줄을 넣으면 개요와 초안이 든 문서가 생깁니다.</p><div class="meta"><span>책 4장</span><span>시트 → AI → 문서</span></div><div class="prog"><span></span><progress max="19" value="0" aria-label="끝낸 단계"></progress><button type="button">표시 지우기</button></div><p class="call">메이크 화면은 영어입니다. 메뉴 이름과 화면은 2026년 12월 말에 직접 따라 하며 확인한 것입니다. 메일 주소는 예시로 바꿨습니다. 화면이 바뀌어 이름이 다르면 뜻이 같은 것을 고르세요. 메이크가 처음이면 <a href="01.html">자동화 1</a>부터 합니다. '3장처럼'이라고 나오는 곳도 자동화 1을 보면 됩니다.</p><div class="toc"><a href="#s1">시트 준비</a><a href="#s2">메이크에서 잇기</a><a href="#s3">결과 확인</a><a href="#s4">잘 안 될 때</a></div><p><b>목표</b>: 시트에 글감 한 줄을 넣으면 개요와 초안이 든 구글 문서가 생깁니다.</p>
 <p><b>준비물</b>: 컴퓨터, 구글 계정과 메이크(Make) 무료 계정. <a href="01.html">3장</a>의 자동화 1을 만들어 봤다면 계정과 연결을 그대로 씁니다. 완성된 글을 블로그에 복사해 붙이는 일은 손으로 합니다.</p>
 <h2 id="s1">시트 준비</h2>
 <ol class="st">
@@ -14,10 +14,10 @@
 <p>진짜 글감은 '모으기' 탭에 적어 둡니다. 연습이 끝난 뒤 경험 메모가 세 줄 이상 채워진 것만 '글감' 탭 맨 아래로 옮깁니다.</p>
 <h2 id="s2">메이크에서 잇기</h2>
 <ol class="st">
-<li><label><input type="checkbox" id="c5"><span class="no">1</span><span class="tx">오른쪽 위의 'Create a new scenario'(새 자동화 만들기)를 누르세요.</span></label></li>
+<li><label><input type="checkbox" id="c5"><span class="no">1</span><span class="tx">오른쪽 위의 '+ Create scenario'(자동화 만들기)를 누르세요.</span></label></li>
 <li><label><input type="checkbox" id="c6"><span class="no">2</span><span class="tx">이름을 '자동화 2 블로그 초안'으로 바꾸세요.</span></label></li>
 <li><label><input type="checkbox" id="c7"><span class="no">3</span><span class="tx">가운데 '+'를 누르고 'Google Sheets'의 'Watch New Rows'(새 행 지켜보기)를 고르세요.</span></label></li>
-<li><label><input type="checkbox" id="c8"><span class="no">4</span><span class="tx"><a href="01.html">3장</a>의 시트 연결 단계처럼 구글 계정을 연결하고, 'Spreadsheet ID'에서 '블로그 글감', 'Sheet Name'에서 '글감'을 고르세요.</span></label></li>
+<li><label><input type="checkbox" id="c8"><span class="no">4</span><span class="tx"><a href="01.html">3장</a>에서 만든 구글 연결이 골라져 있는지 보고, 'Spreadsheet ID'에서 '블로그 글감', 'Sheet Name'에서 '글감'을 고르세요.</span></label></li>
 <li><label><input type="checkbox" id="c9"><span class="no">5</span><span class="tx">'Table contains headers'(머리글 있음)는 'Yes', 'Row with headers'(머리글 범위)는 <code>A1:Z1</code>, 'Limit'(한 번에 읽을 행)은 2로 두세요.</span></label></li>
 <li><label><input type="checkbox" id="c10"><span class="no">6</span><span class="tx">저장한 뒤 'Choose where to start'(시작할 곳)에서 'All'(전부)을 고르세요.</span></label></li>
 <li><label><input type="checkbox" id="c11"><span class="no">7</span><span class="tx">모듈 오른쪽의 '+'를 누르고 'Make AI Toolkit'의 'Simple Text Prompt'(간단한 글 지시)를 붙이세요.</span></label></li>
@@ -46,16 +46,19 @@
 <li><label><input type="checkbox" id="c14"><span class="no">10</span><span class="tx">'Name'에 글감, 'Content'에 AI의 답을 끼우고 저장할 폴더를 고르세요.</span></label></li>
 <li><label><input type="checkbox" id="c15"><span class="no">11</span><span class="tx">'Save'(저장)를 누른 뒤 'Run once'(한 번 실행)를 누르세요.</span></label></li>
 </ol>
+<figure><img src="../assets/ch04-shot-automation2.png" alt="시트, AI, 문서가 이어진 자동화 2를 한 번 실행한 모습입니다" loading="lazy"><figcaption>시트, AI, 문서가 이어진 자동화 2를 한 번 실행한 모습입니다. (실제 화면, 2026년 12월)</figcaption></figure>
 <h2 id="s3">결과 확인</h2>
-<p>폴더에 새 문서가 있고, 제목 후보와 개요와 초안이 순서대로 들어 있으면 됩니다. 메모에 없는 숫자가 <code>[확인: …]</code>으로 남았는지도 봅니다. 맞으면 연습한 것을 치우고 켭니다.</p>
+<p>폴더에 새 문서가 있고, 제목 후보와 개요와 초안이 순서대로 들어 있으면 됩니다. 메모에 없는 숫자가 <code>[확인: …]</code>으로 남았는지도 봅니다.</p>
+<figure><img src="../assets/ch04-shot-draft.png" alt="자동화 2가 만든 문서입니다. 메모에 없는 사실은 &#x27;확인&#x27;으로 비워 두었습니다" loading="lazy"><figcaption>자동화 2가 만든 문서입니다. 메모에 없는 사실은 &#x27;확인&#x27;으로 비워 두었습니다. (실제 화면, 2026년 12월)</figcaption></figure>
+<p>제목 앞의 <code>##</code>은 AI가 붙인 제목 표시입니다. 거슬리면 지시문 끝에 '꾸밈 기호 없이 글로만 써 주세요'를 더합니다. 초안은 1,200자보다 짧게 나올 수 있습니다. 결과가 맞으면 연습한 것을 치우고 켭니다.</p>
 <ol class="st">
 <li><label><input type="checkbox" id="c16"><span class="no">12</span><span class="tx">'글감' 탭의 연습용 줄과 만들어진 연습용 문서를 지우세요. 머리글은 남겨 두세요.</span></label></li>
-<li><label><input type="checkbox" id="c17"><span class="no">13</span><span class="tx">시트 모듈을 오른쪽 클릭하고 'Choose where to start'를 'From now on'(지금부터)으로 바꾸세요.</span></label></li>
+<li><label><input type="checkbox" id="c17"><span class="no">13</span><span class="tx">시트 모듈을 오른쪽 클릭하고 'Choose where to start'에서 'All'(전부)을 다시 고르세요. 연습용 줄을 지웠으므로 이제부터 적는 줄만 읽습니다.</span></label></li>
 <li><label><input type="checkbox" id="c18"><span class="no">14</span><span class="tx">실행 주기를 'Weekly'(매주)로 바꾸고 요일과 시각을 고르세요.</span></label></li>
 <li><label><input type="checkbox" id="c19"><span class="no">15</span><span class="tx">'Save'를 누르고 오른쪽 위 스위치를 켜세요.</span></label></li>
 </ol>
 <p>이제 '글감' 탭에 진짜 글감을 옮깁니다. 무료로 켜 둘 수 있는 자동화는 두 개이므로, 자동화 1을 쓰지 않는다면 끕니다. 시트의 상태는 '초안', '발행'으로 직접 바꿉니다.</p>
-<p>한 편에 드는 크레딧은 약 5로 잡았습니다. 시트 읽기 1, AI 작업 1, 글 분량 2, 문서 만들기 1입니다. 네 편이면 20크레딧이라 무료 한도인 월 1,000크레딧에 여유가 있습니다.</p>
+<p>한 편에 드는 크레딧은 약 5로 잡았습니다. 시트 읽기 1, AI 작업 1, 글 분량 2, 문서 만들기 1입니다. 직접 돌려 보니 3.37크레딧이었습니다. 넉넉히 5로 잡아도 네 편이면 20크레딧이라 무료 한도인 월 1,000크레딧에 여유가 있습니다.</p>
 <h2 id="s4">잘 안 될 때</h2>
 <ul>
 <li>연습할 때 문서가 하나도 생기지 않으면 시작할 곳을 'All'로 다시 고르고 'Run once'를 누릅니다.</li>
